@@ -2,18 +2,15 @@
   "exe/rots:1971503610": [
     [87, 15, 4, "Security/YAMLLoad: Prefer using `YAML.safe_load` over `YAML.load`.", 2087658595]
   ],
-  "gemfiles/modular/style_local.gemfile:3010284027": [
-    [71, 23, 20, "Style/SafeNavigation: Use safe navigation (`&.`) instead of checking if an object exists before calling the method.", 1851388465]
-  ],
   "lib/rots/server_app.rb:973991606": [
     [66, 7, 44, "Style/SafeNavigation: Use safe navigation (`&.`) instead of checking if an object exists before calling the method.", 3155555354]
   ],
-  "rots.gemspec:922385096": [
-    [115, 3, 27, "Gemspec/DependencyVersion: Dependency version specification is required.", 3231645354],
-    [116, 3, 30, "Gemspec/DependencyVersion: Dependency version specification is required.", 2950165766],
-    [117, 3, 31, "Gemspec/DependencyVersion: Dependency version specification is required.", 856856768],
-    [122, 3, 31, "Gemspec/DependencyVersion: Dependency version specification is required.", 4231415917],
-    [124, 3, 30, "Gemspec/DependencyVersion: Dependency version specification is required.", 2088193405]
+  "rots.gemspec:1830769110": [
+    [123, 3, 27, "Gemspec/DependencyVersion: Dependency version specification is required.", 3231645354],
+    [124, 3, 30, "Gemspec/DependencyVersion: Dependency version specification is required.", 2950165766],
+    [125, 3, 31, "Gemspec/DependencyVersion: Dependency version specification is required.", 856856768],
+    [130, 3, 31, "Gemspec/DependencyVersion: Dependency version specification is required.", 4231415917],
+    [132, 3, 30, "Gemspec/DependencyVersion: Dependency version specification is required.", 2088193405]
   ],
   "spec/rots/mocks/integration_spec.rb:1610538235": [
     [9, 16, 13, "RSpec/DescribeClass: The first argument to describe should be the class or module being tested.", 3245556507],

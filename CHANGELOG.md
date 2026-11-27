@@ -60,17 +60,17 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20260801-001 - Generated README gem dashboard links now
   use ClickGems instead of BestGems.
 
-- [kc] kettle-jem/prepare: updated 17 project files:
-  - configuration (1)
-  - dependencies (16)
+- [kc] kettle-jem/prepare: updated 31 project files since the last release:
+  - configuration (2)
+  - dependencies (29)
 
-- [kc] kettle-jem/template: updated 49 project files:
-  - code and tests (4)
+- [kc] kettle-jem/template: updated 64 project files since the last release:
+  - code and tests (5)
   - configuration (1)
-  - dependencies (11)
+  - dependencies (19)
   - documentation (2)
-  - other (5)
-  - workflows (26)
+  - other (9)
+  - workflows (28)
 
 ### Deprecated
 
