@@ -23,6 +23,12 @@ PATH
       webrick
       yaml (~> 0.3)
 
+PATH
+  remote: /var/home/pboling/src/my/ruby-openid/ruby-openid2
+  specs:
+    ruby-openid2 (3.1.0)
+      version_gem (~> 1.1, >= 1.1.17)
+
 GEM
   remote: https://gem.coop/
   specs:
@@ -290,7 +296,7 @@ GEM
       racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
-    nomono (1.1.18)
+    nomono (1.1.19)
       version_gem (~> 1.1, >= 1.1.17)
     openssl (4.0.2)
     optparse (0.8.1)
@@ -477,8 +483,6 @@ GEM
       ast-merge (= 7.1.20)
       tree_haver (= 7.1.20)
       version_gem (~> 1.1, >= 1.1.17)
-    ruby-openid2 (3.1.0)
-      version_gem (~> 1.1, >= 1.1.4)
     ruby-progressbar (1.13.0)
     ruby_engine (2.0.3)
     ruby_version (1.0.3)
@@ -637,7 +641,7 @@ DEPENDENCIES
   kramdown-parser-gfm (~> 1.1)
   minitest (>= 5, < 6)
   mutex_m (~> 0.2)
-  nomono (~> 1.1, >= 1.1.18)
+  nomono (~> 1.1, >= 1.1.19)
   ostruct (~> 0.6, >= 0.6.1)
   rack-openid2 (>= 2)
   rack-session (>= 1)
@@ -655,6 +659,7 @@ DEPENDENCIES
   rubocop-on-rbs (~> 2.2, >= 2.2.0)
   rubocop-packaging (~> 0.6, >= 0.6.0, >= 0)!
   rubocop-ruby2_7 (~> 3.0, >= 3.0.7)
+  ruby-openid2 (~> 3.1, >= 3.1.0)!
   ruby-progressbar (~> 1.13)
   standard (~> 1.54, >= 1.54.0)
   stone_checksums (~> 1.0, >= 1.0.11)
@@ -748,7 +753,7 @@ CHECKSUMS
   mutex_m (0.3.0) sha256=cfcb04ac16b69c4813777022fdceda24e9f798e48092a2b817eb4c0a782b0751
   nokogiri (1.19.7) sha256=abe94507c54cb18f872777b16bdca4aad32b1abdc4c52fe843f1c80fbdf992b8
   nokogiri (1.19.7-x86_64-linux-gnu) sha256=25865ccb462f714e712fdf8906fde07849cb6704a808e3d629d75baa5af5dd3b
-  nomono (1.1.18) sha256=e685e9519143bebabfbcbca3cb32dfbe377a33a3118347240516eb300e4c7385
+  nomono (1.1.19) sha256=bbfe8ed35e7caad79791221981a7918882fd37d4b487d61dc5308052856d312e
   openssl (4.0.2) sha256=1037ad2868ae58df9ad917891c0c0f9815a1172f6846d4bcdd508e4c2ee747c2
   optparse (0.8.1) sha256=42bea10d53907ccff4f080a69991441d611fbf8733b60ed1ce9ee365ce03bd1a
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
@@ -811,7 +816,7 @@ CHECKSUMS
   rubocop-ruby2_7 (3.0.9) sha256=cef00652b334bcca4b18d93e9acf6091ebbc21e2a8529603a2aa4334646f8821
   rubocop-thread_safety (0.8.0) sha256=71fe5e7894fb9acfbd4c2dcd394feabc35bd690f75b0bc846e1504d9e31f9034
   ruby-merge (7.1.20) sha256=576cafec10fb1be95d1d18d1f9d162fe83f01242b81e3bbe5f7cf5ea991213fe
-  ruby-openid2 (3.1.0) sha256=716c7e101162654380d5520fd377a71bc67d85c8f8ccc8f9cf53dca001c896c6
+  ruby-openid2 (3.1.0)
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   ruby_engine (2.0.3) sha256=ca2ae7def8cfcdc2bfb6a186d36d5d59c8b403245dc0256c3802b767fa278aaa
   ruby_version (1.0.3) sha256=5930f9950746b7e6c973184398ee364ee7440b170fef7922b9f5cdf317f1ccb5
