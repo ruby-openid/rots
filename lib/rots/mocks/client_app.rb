@@ -1,4 +1,4 @@
-require "rack/openid" # rack-openid2
+require "rack/openid" # rack-openid
 require "rack/session"
 
 module Rots

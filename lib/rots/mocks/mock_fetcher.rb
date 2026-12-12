@@ -1,4 +1,4 @@
-require "openid" # ruby-openid2
+require "openid" # ruby-openid
 require "rack/utils"
 require "net/http" # stdlib in Ruby < 3, gem after
 require "net/protocol"

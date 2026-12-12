@@ -126,7 +126,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency("psych", "~> 5.1")
   spec.add_dependency("rack", ">= 2")
   spec.add_dependency("rackup", ">= 2")
-  spec.add_dependency("ruby-openid2", "~> 3.1", ">= 3.1.0")
+  spec.add_dependency("ruby-openid", "~> 3.2")
   spec.add_dependency("stringio")
   spec.add_dependency("version_gem", "~> 1.1", ">= 1.1.17")              # ruby >= 2.2.0
   spec.add_dependency("webrick")
@@ -182,7 +182,7 @@ Gem::Specification.new do |spec|
   # spec.add_development_dependency("vcr", ">= 4")                        # 6.0 claims to support ruby >= 2.3, but fails on ruby 2.4
   # spec.add_development_dependency("webmock", ">= 3")                    # Last version to support ruby >= 2.3
   spec.add_development_dependency("minitest", ">= 5", "< 6") # Use assert_nil if expecting nil
-  spec.add_development_dependency("rack-openid2", ">= 2")
+  spec.add_development_dependency("rack-openid", "~> 2.1")
   spec.add_development_dependency("rack-session", ">= 1")
   spec.add_development_dependency("rspec", "~> 3.13")
   spec.add_development_dependency("rspec-block_is_expected", "~> 1.0", ">= 1.0.6")

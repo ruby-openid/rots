@@ -25,7 +25,7 @@ gem "nomono", "~> 1.1", ">= 1.1.19", require: false # ruby >= 3.2.0
 
 # Direct sibling dependencies (env-switched via RUBY_OPENID_DEV)
 direct_sibling_gems = %w[
-  ruby-openid2
+  ruby-openid
 ]
 direct_sibling_dev = ENV.fetch("RUBY_OPENID_DEV", "")
 direct_sibling_local =
@@ -77,7 +77,7 @@ if direct_sibling_gems.any? &&
 
     eval_nomono_gems(
       gems: direct_sibling_gems,
-      requirements: {"ruby-openid2" => ["~> 3.1", ">= 3.1.0"]},
+      requirements: {"ruby-openid" => ["~> 3.2"]},
       prefix: "RUBY_OPENID",
       path_env: "RUBY_OPENID_DEV",
       root: ["src", "my", "ruby-openid"]
