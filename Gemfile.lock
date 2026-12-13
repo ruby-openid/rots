@@ -23,12 +23,6 @@ PATH
       webrick
       yaml (~> 0.3)
 
-PATH
-  remote: /var/home/pboling/src/my/ruby-openid/ruby-openid2
-  specs:
-    ruby-openid2 (3.1.0)
-      version_gem (~> 1.1, >= 1.1.17)
-
 GEM
   remote: https://gem.coop/
   specs:
@@ -294,9 +288,11 @@ GEM
     nokogiri (1.19.7)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
+    nokogiri (1.19.7-arm64-darwin)
+      racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
-    nomono (1.1.19)
+    nomono (1.1.25)
       version_gem (~> 1.1, >= 1.1.17)
     openssl (4.0.2)
     optparse (0.8.1)
@@ -483,6 +479,8 @@ GEM
       ast-merge (= 7.1.20)
       tree_haver (= 7.1.20)
       version_gem (~> 1.1, >= 1.1.17)
+    ruby-openid2 (3.1.0)
+      version_gem (~> 1.1, >= 1.1.4)
     ruby-progressbar (1.13.0)
     ruby_engine (2.0.3)
     ruby_version (1.0.3)
@@ -566,6 +564,8 @@ GEM
     tree_sitter_language_pack (1.28.0)
       rb_sys (>= 0.9.130, < 0.10)
       sorbet-runtime (~> 0.6)
+    tree_sitter_language_pack (1.28.0-arm64-darwin)
+      sorbet-runtime (~> 0.6)
     tree_sitter_language_pack (1.28.0-x86_64-linux)
       sorbet-runtime (~> 0.6)
     tsort (0.2.0)
@@ -617,6 +617,7 @@ GEM
     zeitwerk (2.8.3)
 
 PLATFORMS
+  arm64-darwin-25
   x86_64-linux
 
 DEPENDENCIES
@@ -641,7 +642,7 @@ DEPENDENCIES
   kramdown-parser-gfm (~> 1.1)
   minitest (>= 5, < 6)
   mutex_m (~> 0.2)
-  nomono (~> 1.1, >= 1.1.19)
+  nomono (~> 1.1, >= 1.1.25)
   ostruct (~> 0.6, >= 0.6.1)
   rack-openid2 (>= 2)
   rack-session (>= 1)
@@ -659,7 +660,6 @@ DEPENDENCIES
   rubocop-on-rbs (~> 2.2, >= 2.2.0)
   rubocop-packaging (~> 0.6, >= 0.6.0, >= 0)!
   rubocop-ruby2_7 (~> 3.0, >= 3.0.7)
-  ruby-openid2 (~> 3.1, >= 3.1.0)!
   ruby-progressbar (~> 1.13)
   standard (~> 1.54, >= 1.54.0)
   stone_checksums (~> 1.0, >= 1.0.11)
@@ -693,7 +693,7 @@ CHECKSUMS
   bash-merge (7.1.20) sha256=48aa6ad643498796d634628ba506e49250094286a075d6e5fe71a927612760a0
   benchmark (0.5.0) sha256=465df122341aedcb81a2a24b4d3bd19b6c67c1530713fd533f3ff034e419236c
   bigdecimal (4.1.3) sha256=61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66
-  bundler (4.1.1) sha256=7a76aebebc2e476cbc1e11314200d7fe83c7398d6930f1d048e4d3dd2d0e93e3
+  bundler (4.1.2) sha256=00d5414102213caaae7b4ab058d4b921a27351ac3b87acdb261817f6dccbb667
   bundler-audit (0.9.3) sha256=81c8766c71e47d0d28a0f98c7eed028539f21a6ea3cd8f685eb6f42333c9b4e9
   cgi (0.5.2) sha256=61ca30298171190fd4fa0d8018e57ada456eae9b7a2b78526debf7f0a0e6f8bb
   citrus (3.0.2) sha256=4ec2412fc389ad186735f4baee1460f7900a8e130ffe3f216b30d4f9c684f650
@@ -752,8 +752,9 @@ CHECKSUMS
   mister_bin (0.9.0) sha256=624fe401db4faf1978e84c17e0b320827697a13a6cba4fe656001269079be7d3
   mutex_m (0.3.0) sha256=cfcb04ac16b69c4813777022fdceda24e9f798e48092a2b817eb4c0a782b0751
   nokogiri (1.19.7) sha256=abe94507c54cb18f872777b16bdca4aad32b1abdc4c52fe843f1c80fbdf992b8
+  nokogiri (1.19.7-arm64-darwin) sha256=f27d7f25f4873fbc3aa35a2cc2fb680c98555fec1925348da439d0869d541142
   nokogiri (1.19.7-x86_64-linux-gnu) sha256=25865ccb462f714e712fdf8906fde07849cb6704a808e3d629d75baa5af5dd3b
-  nomono (1.1.19) sha256=bbfe8ed35e7caad79791221981a7918882fd37d4b487d61dc5308052856d312e
+  nomono (1.1.25) sha256=5376cdc9d04ea9a22333bca402db027b6fcbfa8a4db80c753fdc887d2a3483ab
   openssl (4.0.2) sha256=1037ad2868ae58df9ad917891c0c0f9815a1172f6846d4bcdd508e4c2ee747c2
   optparse (0.8.1) sha256=42bea10d53907ccff4f080a69991441d611fbf8733b60ed1ce9ee365ce03bd1a
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
@@ -816,7 +817,7 @@ CHECKSUMS
   rubocop-ruby2_7 (3.0.9) sha256=cef00652b334bcca4b18d93e9acf6091ebbc21e2a8529603a2aa4334646f8821
   rubocop-thread_safety (0.8.0) sha256=71fe5e7894fb9acfbd4c2dcd394feabc35bd690f75b0bc846e1504d9e31f9034
   ruby-merge (7.1.20) sha256=576cafec10fb1be95d1d18d1f9d162fe83f01242b81e3bbe5f7cf5ea991213fe
-  ruby-openid2 (3.1.0)
+  ruby-openid2 (3.1.0) sha256=716c7e101162654380d5520fd377a71bc67d85c8f8ccc8f9cf53dca001c896c6
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   ruby_engine (2.0.3) sha256=ca2ae7def8cfcdc2bfb6a186d36d5d59c8b403245dc0256c3802b767fa278aaa
   ruby_version (1.0.3) sha256=5930f9950746b7e6c973184398ee364ee7440b170fef7922b9f5cdf317f1ccb5
@@ -848,6 +849,7 @@ CHECKSUMS
   toml-rb (4.2.2) sha256=b41cf36117bafab84c72017697ab49fe49a065e2bcfa6dffb704389fb7b0a60a
   tree_haver (7.1.20) sha256=726d82de36ef4425c503e10c1b489df220f64a5922cf8139a772aeba17f30232
   tree_sitter_language_pack (1.28.0) sha256=bc075cb1fe2fe88819d0f3a7d69464b8485e12217312a7b2f341e7d22c12f908
+  tree_sitter_language_pack (1.28.0-arm64-darwin) sha256=17c545eb64bed34520d20f90667a64ee6fe3a80272839decd81ca6dfa133a56e
   tree_sitter_language_pack (1.28.0-x86_64-linux) sha256=a97fbdb098f8b064989bbce626c025b7b1f177d6978a8c27dcbe050ffe390ca5
   tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
   tty-cursor (0.7.1) sha256=79534185e6a777888d88628b14b6a1fdf5154a603f285f80b1753e1908e0bf48
@@ -870,4 +872,4 @@ CHECKSUMS
   zeitwerk (2.8.3) sha256=2c85125a8467ce069e20123d1e709a08955c9d29c118c25b46b7b7fafdbb92e5
 
 BUNDLED WITH
-  4.1.1
+  4.1.2
