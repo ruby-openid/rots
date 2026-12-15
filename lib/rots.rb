@@ -9,7 +9,7 @@ require "openssl"
 require "optparse"
 require "rack"
 require "rackup"
-require "openid" # ruby-openid2
+require "openid" # ruby-openid
 require "stringio"
 require "webrick"
 require "yaml"

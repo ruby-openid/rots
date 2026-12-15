@@ -3,9 +3,9 @@ require "rots/test"
 
 OpenID.fetcher = Rots::Mocks::Fetcher.new(Rots::Mocks::RotsServer.new)
 
-# This is mostly a copy of the specs from rack-openid2
+# This is mostly a copy of the specs from rack-openid
 # This is to ensure that this library does not accidentally
-#   break the underlying functionality of rack-openid2.
+#   break the underlying functionality of rack-openid.
 RSpec.describe "integration" do
   describe "headers" do
     it "builds header" do

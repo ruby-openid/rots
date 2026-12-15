@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 # External library dependencies
-require "rack/openid" # rack-openid2
-require "rack/openid/simple_auth" # Not loaded by rack-openid2, by default
+require "rack/openid" # rack-openid
+require "rack/openid/simple_auth" # Not loaded by rack-openid, by default
 require "version_gem/ruby"
 require "rack/mock"
 require "minitest/assertions"

@@ -41,6 +41,11 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+- Depend on `ruby-openid ~> 3.2` instead of `ruby-openid2`; `ruby-openid` is canonical again
+  and `ruby-openid2` 3.2+ is only a wrapper. Loading both would put two copies of
+  `lib/openid.rb` on the load path.
+- Development: test against `rack-openid ~> 2.1` instead of `rack-openid2`.
+
 - The `rots` executable now supports `-v` / `--version` and prints a standard
   startup header on normal runs.
 - Retemplated generated project metadata, support documentation, CI workflows,
